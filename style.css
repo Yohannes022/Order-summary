@@ -1,0 +1,206 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Red+Hat+Display:ital,wght@0,300..900;1,300..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap");
+
+* {
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+}
+
+body {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	background: hsl(225, 100%, 94%);
+	height: 100vh;
+	font-family: "Red Hat Display", sans-serif;
+}
+.pattern {
+	position: absolute;
+	inset: 0;
+	z-index: -1;
+	pointer-events: none;
+}
+
+.main-container {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	width: 400px;
+	/* Remove height: 65vh; */
+	border-radius: 20px;
+	box-shadow: 0 11px 20px .1px hsl(224, 23%, 59%);
+	overflow: hidden;
+}
+
+.hero-img {
+	width: 100%;
+	border-top-left-radius: 20px;
+	border-top-right-radius: 20px;
+}
+
+.hero-desc {
+	background: white;
+	/* Remove height: 100vh; */
+	z-index: 1;
+	display: flex;
+	flex-direction: column;
+	gap: 1em;
+	align-items: center;
+	padding: 2em 3em;
+	border-bottom-left-radius: 20px;
+	border-bottom-right-radius: 20px;
+	text-align: center;
+}
+
+.titel {
+	color: hsl(223, 47%, 23%);
+	font-size: 30px;
+	font-weight: 900;
+}
+
+.desc {
+	color: hsl(224, 23%, 55%);
+	font-size: 16px;
+}
+
+.plan {
+	display: flex;
+	justify-content: space-evenly;
+	align-items: center;
+	background: hsl(225, 100%, 98%);
+	margin: .5em 0;
+	padding: .3em;
+	height: 10vh;
+	width: 100%;
+	border-radius: 10px;
+	gap: .5em;
+}
+
+.annual {
+	display: flex;
+	flex-direction: column;
+	gap: .4em;
+	width: 50%;
+	text-align: left;
+}
+
+.type {
+	font-size: 18px;
+	font-weight: 700;
+	color: hsl(223, 47%, 23%);
+}
+
+.price {
+	font-size: 15px;
+	font-weight: 500;
+	color: hsl(224, 23%, 55%);
+}
+
+.plan>a {
+	color: hsl(245, 75%, 52%);
+	font-weight: 700;
+	font-size: 14px;
+}
+
+button {
+	width: 100%;
+	min-height: 45px;
+	border: none;
+	font-weight: 700;
+	border-radius: 10px;
+	cursor: pointer;
+}
+
+.continue {
+	background: hsl(245, 75%, 52%);
+	color: white;
+	box-shadow: 0 13px 20px .1px hsl(224, 23%, 59%);
+}
+
+.cancel {
+	color: hsl(224, 23%, 55%);
+	background: none;
+}
+
+.plan > a:hover {
+	text-decoration: none;
+	opacity: 0.7;
+ }
+ 
+ .continue:hover {
+	opacity: 0.8;
+ }
+ 
+ .cancel:hover {
+	color: hsl(223, 47%, 23%);
+ }
+
+/* =========================
+   MOBILE RESPONSIVENESS
+========================= */
+
+@media screen and (max-width: 375px) {
+
+    body {
+        min-height: 100vh;
+        height: auto;
+		  width: 100%;
+        padding: 30px 20px;
+    }
+
+    .main-container {
+        width: 100%;
+        max-width: 350px;
+        height: auto;
+        border-radius: 20px;
+    }
+
+    .hero-img {
+        width: 100%;
+        height: auto;
+    }
+
+    .hero-desc {
+        width: 100%;
+        padding: 2em 1.5em;
+        gap: 1.2em;
+    }
+
+    .titel {
+        font-size: 23px;
+    }
+
+    .desc {
+        font-size: 15px;
+        line-height: 1.6;
+    }
+
+    .plan {
+        height: auto;
+        min-height: 75px;
+        padding: 12px;
+        gap: 10px;
+    }
+
+    .annual {
+        width: auto;
+        flex: 1;
+        gap: .3em;
+    }
+
+    .type {
+        font-size: 15px;
+    }
+
+    .price {
+        font-size: 14px;
+    }
+
+    .plan > a {
+        font-size: 13px;
+    }
+
+    button {
+        min-height: 45px;
+    }
+}
